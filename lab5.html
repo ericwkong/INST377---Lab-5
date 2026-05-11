@@ -1,0 +1,46 @@
+<html>
+  <head>
+    <title>Lab 5 Currency Converter</title>
+    <script defer src="lab5.js"></script>
+    <style>
+      body {
+        background-color: bisque;
+      }
+
+      #result {
+        font-size: 48px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Currency Converter</h1>
+
+    <form
+      onsubmit="
+        convertCurrency();
+        return false;
+      "
+    >
+      <label for="fromCurrency">From Currency: </label>
+      <select id="fromCurrency" name="fromCurrency"></select>
+
+      <br /><br />
+
+      <label for="toCurrency">To Currency: </label>
+      <select id="toCurrency" name="toCurrency"></select>
+
+      <br /><br />
+
+      <label for="amount">Amount: </label>
+      <input type="number" id="amount" name="amount" step="0.01" required />
+
+      <br /><br />
+
+      <input type="submit" value="Convert" />
+    </form>
+
+    <h2 id="result"></h2>
+  </body>
+</html>
